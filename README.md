@@ -132,6 +132,7 @@ In 2025, **AI isn't just a tool—it's your competitive advantage.** While other
 - **[Fireflies.ai](https://fireflies.ai/)** ⭐⭐⭐⭐⭐ - AI meeting assistant. Auto-joins calls and transcribes. `Free + Paid`
 - **[Grain](https://grain.com/)** ⭐⭐⭐⭐ - Record, transcribe, and share meeting highlights.
 - **[tldv](https://tldv.io/)** ⭐⭐⭐⭐ - Meeting recorder with AI summaries. Free for individual use.
+- **[ReMynd](https://remyndai.com/)** - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. `Freemium`
 
 ### Email & Communication
 - **[Superhuman](https://superhuman.com/)** ⭐⭐⭐⭐ - AI-powered email with smart features. `$30/month`
