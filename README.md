@@ -96,6 +96,7 @@ In 2025, **AI isn't just a tool—it's your competitive advantage.** While other
 - **[Runway](https://runwayml.com/)** ⭐⭐⭐⭐⭐ - AI video editing and generation. Text-to-video.
 - **[Synthesia](https://www.synthesia.io/)** ⭐⭐⭐⭐ - AI video avatars. Create videos without filming.
 - **[Descript](https://www.descript.com/)** ⭐⭐⭐⭐⭐ - Edit video by editing text. Remove filler words automatically.
+- **[LobbyClip](https://www.lobbyclip.com/)** (Not independently rated) - Two-photo Hotel Lobby-style duo videos for friends, couples or pets; paid $4.99/480p or $8.99/720p per video, with a conditional one-time trial.
 
 ---
 
