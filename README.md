@@ -105,7 +105,8 @@ In 2025, **AI isn't just a tool—it's your competitive advantage.** While other
 - **[Claude](https://claude.ai/)** ⭐⭐⭐⭐⭐ - Best for long-form content, technical writing, and analysis. Excellent for documentation.
 - **[ChatGPT](https://chat.openai.com/)** ⭐⭐⭐⭐⭐ - General purpose. GPT-4 is excellent for everything. `$20/month`
 - **[Grok](https://x.ai/)** ⭐⭐⭐⭐ - X/Twitter's AI with real-time data access. Great for current events and trending topics. `Included with X Premium+`
-- **[Grammarly](https://www.grammarly.com/)** ⭐⭐⭐⭐ - Grammar, tone, and clarity. Browser extension available. `Free + Paid`
+- **[Seb AI](https://sebaioffical.lovable.app) ⭐⭐⭐⭐ - Free AI chat with no sign-up; free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4/S4.1, and an API with tools and reasoning supported. All models trained by Seb AI Inc. **Free + Paid**
+- [Grammarly](https://www.grammarly.com/)** ⭐⭐⭐⭐ - Grammar, tone, and clarity. Browser extension available. `Free + Paid`
 - **[Notion AI](https://www.notion.so/product/ai)** ⭐⭐⭐⭐ - Built into Notion. Great for notes and docs. `$10/month`
 
 ### Content Creation
